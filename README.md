@@ -1,10 +1,11 @@
 # Tafseela - تفصيلة
 > **Live the Experience. Wear Your Fit. | عيش التجربة.. والبس تفصيلتك**
 
-### 📂 Quick Access: Complete Project Deliverables & Live Prototype
-* **📁 [ALL PROJECT DELIVERABLES & DOCUMENTATION (Google Drive Master Folder)](https://drive.google.com/drive/folders/1_O-xQEhw3nO6bVbopkOXvFy8hb8M9ysv?usp=drive_link)** — *Contains the full SOSTAC Marketing Plan, Project Foundation, Social Media Strategy, SEO Strategy, Content Strategy, and Master Visuals.*
+### 📂 Quick Access: Deliverables, Live Prototype & Official Channels
+* **📁 [ALL PROJECT DELIVERABLES & DOCUMENTATION (Google Drive Master Folder)](https://drive.google.com/drive/folders/1_O-xQEhw3nO6bVbopkOXvFy8hb8M9ysv?usp=drive_link)** — *Full SOSTAC Marketing Plan, Project Foundation, Social Media Strategy, SEO Strategy, Content Strategy, and Master Visuals.*
 * **🚀 [INTERACTIVE LIVE PROTOTYPE (Tafseela Web App Demo)](https://pixel-perfect-replay-66651.lovable.app)** — *Try the 3D Body-Matched Avatar & AI Custom Apparel Studio.*
 * **📊 [PROJECT GOVERNANCE & EXECUTION ROADMAP (Master Tracker Sheet)](https://docs.google.com/spreadsheets/d/1uNS4EEBns9CJOyESXPy5VO689wPPh2eHJbQpHsU5_TU/edit?usp=sharing)** — *Work breakdown, milestones, and team deliverables status.*
+* **📱 Official Social Media (`@tafseela.clothing`):** [Instagram](https://www.instagram.com/tafseela.clothing/) • [TikTok](https://www.tiktok.com/@tafseela.clothing) • [Facebook](https://www.facebook.com/profile.php?id=61597083724649)
 
 ---
 
@@ -43,6 +44,11 @@ Eliminating online sizing guesswork and high factory Minimum Order Quantities (M
 * **Conversational & Email CRM:** `ManyChat` (Keyword Comment-to-DM automation), `WhatsApp Business API` (order tracking & CS), `Mailchimp` (lifecycle & abandoned-avatar flows).
 * **Analytics, SEO & Content:** `Google Analytics 4 (GA4)`, `Google Search Console (GSC)`, `Meta & TikTok Pixels`, `Semrush`, `Similarweb`, `CapCut Pro`, `Meta Business Suite`, and `TikTok Studio`.
 
+### 📱 Official Social Media Channels
+* **Instagram:** [instagram.com/tafseela.clothing](https://www.instagram.com/tafseela.clothing/) — *3D Fit Reels, AI Design Showcases & ManyChat Keyword Funnels*
+* **TikTok:** [tiktok.com/@tafseela.clothing](https://www.tiktok.com/@tafseela.clothing) — *Gen-Z Streetwear Styling, Community Remixes & Spark Ads*
+* **Facebook:** [Tafseela Official Page](https://www.facebook.com/profile.php?id=61597083724649) — *B2C Squad Campaigns, B2B Micro-Brand Drops & Retargeting*
+
 ---
 
 ## 🌐 العربية
@@ -79,6 +85,11 @@ Eliminating online sizing guesswork and high factory Minimum Order Quantities (M
 * **الدفع والتشغيل:** نظام تحصيل عربون 50% إلكترونياً (`InstaPay`، المحافظ الإلكترونية، البطاقات) + الدفع عند الاستلام، وتوليد ملفات التصنيع الفنية (`Tech Packs`) تلقائياً لورش القاهرة للتنفيذ خلال 5 أيام.
 * **التسويق الحواري والبريد الإلكتروني:** أتمتة الردود والرسائل عبر `ManyChat`، وخدمة العملاء وتتبع الطلبات عبر `WhatsApp Business API`، وحملات الاحتفاظ بالعملاء عبر `Mailchimp`.
 * **التحليل، السيو، وصناعة المحتوى:** `Google Analytics 4 (GA4)`، `Google Search Console`، `Meta & TikTok Pixels`، `Semrush`، `Similarweb`، و`CapCut Pro`.
+
+### 📱 قنوات التواصل الاجتماعي الرسمية (Official Social Channels)
+* **إنستغرام (Instagram):** [instagram.com/tafseela.clothing](https://www.instagram.com/tafseela.clothing/) — *فيديوهات الآفاتار ثلاثي الأبعاد، استعراض التصاميم بالذكاء الاصطناعي، وأتمتة الرسائل*
+* **تيك توك (TikTok):** [tiktok.com/@tafseela.clothing](https://www.tiktok.com/@tafseela.clothing) — *تنسيقات الستريت وير، تعديل تصاميم المجتمع، وإعلانات Spark Ads*
+* **فيسبوك (Facebook):** [صفحة تفصيلة الرسمية](https://www.facebook.com/profile.php?id=61597083724649) — *حملات مجموعات الأصدقاء، عروض البراندات الناشئة B2B، وإعادة الاستهداف*
 
 ---
 
