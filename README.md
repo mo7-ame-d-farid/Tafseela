@@ -1,9 +1,28 @@
 # Tafseela - تفصيلة
 > **Live the Experience. Wear Your Fit. | عيش التجربة.. والبس تفصيلتك**
 
+### 📂 Quick Access: Complete Project Deliverables & Live Prototype
+* **📁 [ALL PROJECT DELIVERABLES & DOCUMENTATION (Google Drive Master Folder)](https://drive.google.com/drive/folders/1_O-xQEhw3nO6bVbopkOXvFy8hb8M9ysv?usp=drive_link)** — *Contains the full SOSTAC Marketing Plan, Project Foundation, Social Media Strategy, SEO Strategy, Content Strategy, and Master Visuals.*
+* **🚀 [INTERACTIVE LIVE PROTOTYPE (Tafseela Web App Demo)](https://pixel-perfect-replay-66651.lovable.app)** — *Try the 3D Body-Matched Avatar & AI Custom Apparel Studio.*
+* **📊 [PROJECT GOVERNANCE & EXECUTION ROADMAP (Master Tracker Sheet)](https://docs.google.com/spreadsheets/d/1uNS4EEBns9CJOyESXPy5VO689wPPh2eHJbQpHsU5_TU/edit?usp=sharing)** — *Work breakdown, milestones, and team deliverables status.*
+
 ---
 
 ## 🌐 English
+
+### 📂 Complete Work Repository (All Deliverables)
+All research, strategic plans, audits, and presentation deliverables produced by the team are centralized and publicly accessible in one organized folder:
+> **🔗 [Open Tafseela Complete Project Folder on Google Drive](https://drive.google.com/drive/folders/1_O-xQEhw3nO6bVbopkOXvFy8hb8M9ysv?usp=drive_link)**
+
+**Included Inside the Master Folder:**
+1. **Project Foundation & Value Proposition** (`B2C Custom Streetwear` & `B2B Zero-MOQ White-Label` models).
+2. **Initial Marketing Overview & 90-Day Soft Launch Validation Plan** (Zero-Ad-Spend organic gate).
+3. **Full Digital Marketing Plan (`SOSTAC Model`)** (Market sizing, 5-competitor audit, 5Ss SMART matrix, and 410,000 EGP budget allocation).
+4. **Social Media Strategy** (Content pillars `35/25/25/15`, short-form video hooks, and ManyChat automation flows).
+5. **Bilingual SEO Strategy (`tafseela.eg`)** (Technical Lighthouse fixes, `/ar` & `/en` `hreflang` architecture, and 24-guide content roadmap).
+6. **Omnichannel Content Strategy** (`TOFU → MOFU → BOFU` funnel execution and retention sequences).
+
+---
 
 ### 📌 Project Overview
 **Tafseela** (`tafseela.eg`) is Egypt’s first website-first Fashion-Tech platform combining a **True-to-Body 3D Avatar**, an **AI-Assisted Design Studio**, and on-demand local cut-and-sew tailoring.
@@ -24,14 +43,23 @@ Eliminating online sizing guesswork and high factory Minimum Order Quantities (M
 * **Conversational & Email CRM:** `ManyChat` (Keyword Comment-to-DM automation), `WhatsApp Business API` (order tracking & CS), `Mailchimp` (lifecycle & abandoned-avatar flows).
 * **Analytics, SEO & Content:** `Google Analytics 4 (GA4)`, `Google Search Console (GSC)`, `Meta & TikTok Pixels`, `Semrush`, `Similarweb`, `CapCut Pro`, `Meta Business Suite`, and `TikTok Studio`.
 
-### 🚀 Live Prototype & Master Deliverables
-* **Interactive Live Prototype:** [Explore Tafseela Live Demo](https://pixel-perfect-replay-66651.lovable.app)
-* **Project Governance, Roadmap & Team Tracker:** [View Master DM Roadmap & Deliverables Sheet](https://docs.google.com/spreadsheets/d/1uNS4EEBns9CJOyESXPy5VO689wPPh2eHJbQpHsU5_TU/edit?usp=sharing)
-* **Master Documentation Included:** Full SOSTAC Digital Marketing Plan, 5-Competitor Website/SEO & Social Audits, 5Ss SMART Matrix, 24-Article Bilingual SEO Roadmap, 2027 Content Calendar, and 410,000 EGP Financial & Unit Economics Model.
-
 ---
 
 ## 🌐 العربية
+
+### 📂 مجلد مخرجات المشروع الكاملة (جميع ملفات الشغل)
+تم تجميع كافة ملفات البحث، الخطط التسويقية، تحليلات المنافسين، واستراتيجيات التنفيذ التي أنجزها الفريق في مجلد مركزي واحد متاح للاطلاع المباشر:
+> **🔗 [اضغط هنا لفتح المجلد الشامل لكل شغل مشروع تفصيلة (Google Drive)](https://drive.google.com/drive/folders/1_O-xQEhw3nO6bVbopkOXvFy8hb8M9ysv?usp=drive_link)**
+
+**محتويات المجلد الشامل:**
+1. **تأسيس المشروع والقيمة المقترحة (`Project Foundation`):** تفاصيل نموذج العمل المزدوج للأفراد (`B2C`) والعلامات الناشئة (`B2B Zero-MOQ`).
+2. **الخطة التسويقية الأولية (`Initial Marketing Overview`):** مستهدفات مرحلة الإطلاق التجريبي (90 يوماً) بميزانية إعلانية صفرية.
+3. **خطة التسويق الرقمي المتكاملة (`SOSTAC Model`):** تحليل السوق، فحص 5 منافسين، مصفوفة `5Ss`، وتوزيع الميزانية (`410,000 جنيه مصري`).
+4. **استراتيجية السوشيال ميديا (`Social Media Strategy`):** ركائز المحتوى (`35/25/25/15`)، خطافات الفيديو القصير، وأتمتة الرسائل عبر `ManyChat`.
+5. **استراتيجية تحسين محركات البحث (`SEO Strategy`):** الإصلاحات التقنية للموقع، البنية ثنائية اللغة (`/ar` و `/en`)، وخطة الـ 24 مقالاً.
+6. **استراتيجية المحتوى عبر القمع التسويقي (`Content Strategy`):** خطة تحويل الزوار عبر مراحل `TOFU → MOFU → BOFU` ورفع معدل إعادة الشراء.
+
+---
 
 ### 📌 نظرة عامة على المشروع
 **تفصيلة (`tafseela.eg`)** هي أول منصة مصرية لتكنولوجيا الأزياء (**Fashion-Tech**) تدمج بين **الآفاتار ثلاثي الأبعاد المطابق لمقاسات الجسم (3D Body-Matched Avatar)**، و**استوديو التصميم المدعوم بالذكاء الاصطناعي**، والتفصيل المحلي عند الطلب.
@@ -51,11 +79,6 @@ Eliminating online sizing guesswork and high factory Minimum Order Quantities (M
 * **الدفع والتشغيل:** نظام تحصيل عربون 50% إلكترونياً (`InstaPay`، المحافظ الإلكترونية، البطاقات) + الدفع عند الاستلام، وتوليد ملفات التصنيع الفنية (`Tech Packs`) تلقائياً لورش القاهرة للتنفيذ خلال 5 أيام.
 * **التسويق الحواري والبريد الإلكتروني:** أتمتة الردود والرسائل عبر `ManyChat`، وخدمة العملاء وتتبع الطلبات عبر `WhatsApp Business API`، وحملات الاحتفاظ بالعملاء عبر `Mailchimp`.
 * **التحليل، السيو، وصناعة المحتوى:** `Google Analytics 4 (GA4)`، `Google Search Console`، `Meta & TikTok Pixels`، `Semrush`، `Similarweb`، و`CapCut Pro`.
-
-### 🚀 البروتوتايب الحي ومخرجات المشروع
-* **تجربة النموذج الأولي الحي (Live Prototype):** [اضغط هنا لتجربة منصة تفصيلة](https://pixel-perfect-replay-66651.lovable.app)
-* **خريطة العمل ومتابعة تسليمات الفريق (Master Tracker):** [اضغط هنا لفتح ملف متابعة المشروع](https://docs.google.com/spreadsheets/d/1uNS4EEBns9CJOyESXPy5VO689wPPh2eHJbQpHsU5_TU/edit?usp=sharing)
-* **مخرجات التوثيق الكاملة:** خطة التسويق الرقمي المتكاملة بنموذج `SOSTAC`، تحليل تفصيلي لـ 5 منافسين (المواقع، السيو، والسوشيال ميديا)، مصفوفة الأهداف `5Ss`، خطة السيو (24 مقالاً)، جدول المحتوى السنوي لعام 2027، والخطة المالية والميزانية التفصيلية (`410,000 جنيه مصري`).
 
 ---
 
